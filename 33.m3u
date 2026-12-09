@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="LogosTV.us"tvg-logo="https://i.imgur.com/h8DioXU.png"group-title="Arabic",Logos TV Mubasher (1080p) [Not 24/7]
-https://www.google.com/goto?url=CAESWwHEIkXXnMHMJEDbyHJLPoR2rY3oNCkF7BoXRRX9cM57uP5SYXAvB8EtEcCrOR42bL5P4rQtpa1X3WFZ_5sKPLHaAYk24EVY1oR_v7lVtdg8TxOFbMDRDTFvRPs
+https://m5.livecdn.io/logoschannel.com/logoseng/chunklist_w580197684.m3u8
 #EXTINF:-1 tvg-id="LogosTVEnglish.us"tvg-logo="https://i.imgur.com/LDfEK81.png"group-title="United States",Logos TV English (1080p) [Not 24/7]
 https://5aafcc5de91f1.streamlock.net/logoschannel.com/logoseng/playlist.m3u8
 #EXTINF:-1 tvg-id="CopticTV.eg"tvg-logo="https://www.ctvchannel.tv/images/CTV-logo-white.png"tvg-shift=""group-title="Religious":http-referrer="":http-user-agent="",Coptic TVNagy (720p)
