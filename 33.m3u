@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="LogosTV.us"tvg-logo="https://i.imgur.com/h8DioXU.png"group-title="Arabic",Logos TV Mubasher (1080p) [Not 24/7]
-
+https://m5.livecdn.io/logoschannel.com/logostv.smil/chunklist_w305641256_b2728000_slar.m3u8
 https://m5.livecdn.io/logoschannel.com/logoseng/chunklist_w580197684.m3u8
 #EXTINF:-1 tvg-id="LogosTVEnglish.us"tvg-logo="https://i.imgur.com/LDfEK81.png"group-title="United States",Logos TV English (1080p) [Not 24/7]
 https://5aafcc5de91f1.streamlock.net/logoschannel.com/logoseng/playlist.m3u8
