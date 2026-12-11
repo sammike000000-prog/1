@@ -43,7 +43,8 @@ https://5d658d7e9f562.streamlock.net/alfadytv.tv/alfadytv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlhayatTV.eg"tvg-logo="https://i.imgur.com/bl9ie9u.png"group-title="Egypt",Alhayat TV (720p)
 https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="Al Horrya",Al Horrya
-https://5b622f07944df.streamlock.net/alhorreya.tv/alhorreya.smil/chunklist_w251170495_b143000_slar.m3u8
+https://m5.livecdn.io/alhorreya.tv/alhorreya.smil/chunklist_w479198714_b2928000_slar.m3u8
+
 #EXTINF:-1 tvg-id="AlkarmaTVYouthEnglish.us"tvg-logo="https://i.imgur.com/kpuO8m7.png"group-title="United States",Alkarma TV Youth & English (1080p) [Not 24/7]
 https://5aafcc5de91f1.streamlock.net/alkarmatv.com/alkarmaus.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlkarmaTVAustralia.us"tvg-logo="https://i.imgur.com/90ykspa.png"group-title="United States",Alkarma TV Australia (1080p)
